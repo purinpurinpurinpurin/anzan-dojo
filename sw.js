@@ -1,9 +1,9 @@
 // 電波がない時でも動くように、アプリのファイルをスマホの中に控えておく仕組み。
 // アプリや問題を直したら VERSION の数字を上げる(スマホ側が新しい物を取り直す)。
-const VERSION = 6;
+const VERSION = 7;
 const CACHE = 'anzan-dojo-v' + VERSION;
 const FILES = [
-  './', './index.html', './manifest.json', './data/tips.js',
+  './', './index.html', './manifest.json', './data/tips.js', './data/tips_more1.js', './data/tips_more2.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'
 ];
 
