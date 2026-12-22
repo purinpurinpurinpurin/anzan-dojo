@@ -1,9 +1,9 @@
 // 電波がない時でも動くように、アプリのファイルをスマホの中に控えておく仕組み。
 // アプリや問題を直したら VERSION の数字を上げる(スマホ側が新しい物を取り直す)。
-const VERSION = 13;
+const VERSION = 14;
 const CACHE = 'anzan-dojo-v' + VERSION;
 const FILES = [
-  './', './index.html', './manifest.json', './data/tips.js', './data/tips_more1.js', './data/tips_more2.js', './data/tips_more3.js', './data/tips_more4.js', './data/tips_more5.js', './data/tips_more6.js', './data/tips_more7.js', './data/tips_more8.js', './data/tips_more9.js', './data/tips_more10.js', './data/tips_more11.js', './data/tips_more12.js', './data/tips_more13.js', './data/tips_more14.js', './data/tips_more15.js', './data/tips_more16.js', './data/tips_more17.js', './data/tips_more18.js', './data/tips_more19.js', './data/tips_more20.js', './data/tips_more21.js', './data/tips_more22.js', './data/tips_more23.js', './data/tips_more24.js', './data/tips_more25.js', './data/tips_more26.js',
+  './', './index.html', './manifest.json', './data/tips.js', './data/tips_more1.js', './data/tips_more2.js', './data/tips_more3.js', './data/tips_more4.js', './data/tips_more5.js', './data/tips_more6.js', './data/tips_more7.js', './data/tips_more8.js', './data/tips_more9.js', './data/tips_more10.js', './data/tips_more11.js', './data/tips_more12.js', './data/tips_more13.js', './data/tips_more14.js', './data/tips_more15.js', './data/tips_more16.js', './data/tips_more17.js', './data/tips_more18.js', './data/tips_more19.js', './data/tips_more20.js', './data/tips_more21.js', './data/tips_more22.js', './data/tips_more23.js', './data/tips_more24.js', './data/tips_more25.js', './data/tips_more26.js', './data/tips_more27.js',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'
 ];
 
