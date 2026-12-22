@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const files = [...html.matchAll(/<script src="(data\/tips[^"]*\.js)"><\/script>/g)].map(m => m[1]);
-const extra = fs.readdirSync(path.join(root, 'data')).filter(f => /^tips.*\.js$/.test(f)).map(f => 'data/' + f).filter(f => !files.includes(f));
+const extra = process.env.ONLY_LISTED ? [] : fs.readdirSync(path.join(root, 'data')).filter(f => /^tips.*\.js$/.test(f)).map(f => 'data/' + f).filter(f => !files.includes(f));
 const win = {};
 const ctx = vm.createContext({ window: win, Math, console });
 const errs = [];
